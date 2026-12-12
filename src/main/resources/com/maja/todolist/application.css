@@ -1,0 +1,14 @@
+.root {
+    -fx-font-family: 'Verdana';
+    -fx-font-size: 18px;
+    -fx-base: lightsteelblue;
+}
+
+.label{
+    -fx-text-fill:darkred;
+}
+
+.button{
+    -fx-pref-width:70px;
+}
+
