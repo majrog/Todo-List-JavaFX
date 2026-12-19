@@ -89,16 +89,8 @@
         <VBox style="-fx-background-color: white">
             <TextArea fx:id="itemDetailArea" VBox.vgrow="ALWAYS" wrapText="true"/>
             <HBox>
-                <Label text = "Due: " style="-fx-background-color: white">
-                    <font  >
-                        <Font name="Verdana bold" size="20"/>
-                    </font>
-                </Label>
-                <Label fx:id="deadlineLabel" style="-fx-background-color: white">
-                    <font>
-                        <Font name ="Verdana bold" size="20"/>
-                    </font>
-                </Label>
+                <Label text = "Due: " styleClass="moj-label"/>
+                <Label fx:id="deadlineLabel" styleClass="moj-label"/>
             </HBox>
         </VBox>
 

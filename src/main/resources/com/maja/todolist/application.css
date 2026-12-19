@@ -12,3 +12,7 @@
     -fx-pref-width:70px;
 }
 
+.moj-label{
+    -fx-background-color: midnightblue;
+    -fx-text-fill:lightsteelblue;
+}
