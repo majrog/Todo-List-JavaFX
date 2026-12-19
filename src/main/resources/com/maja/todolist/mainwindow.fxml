@@ -90,7 +90,7 @@
             <TextArea fx:id="itemDetailArea" VBox.vgrow="ALWAYS" wrapText="true"/>
             <HBox>
                 <Label text = "Due: " styleClass="moj-label"/>
-                <Label fx:id="deadlineLabel" styleClass="moj-label"/>
+                <Label fx:id="deadlineLabel" id="deadline-label" />
             </HBox>
         </VBox>
 

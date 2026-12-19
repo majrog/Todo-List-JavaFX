@@ -5,17 +5,27 @@
 
 }
 
-.label{
-    -fx-text-fill:midnightblue;
-}
+/*.label{*/
+/*    -fx-text-fill:midnightblue;*/
+/*}*/
 
 .button{
     -fx-pref-width:70px;
+
 }
 
 .moj-label{
     -fx-background-color: midnightblue;
     -fx-text-fill:lightsteelblue;
+    -fx-border-radius: 10px;
+    -fx-background-radius:10px;
+    -fx-padding: 5px 10px 5px 10px;
+}
+
+#deadline-label{
+    -fx-padding: 5px 10px 5px 10px;
+    -fx-font-weight: bold;
+
 }
 
 /*.moj-label:hover{*/
@@ -27,4 +37,6 @@
 
 .text-area{
     -fx-background-color: midnightblue;
+    -fx-border-width: 10px;
+    -fx-border-color: lightsteelblue;
 }
