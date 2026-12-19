@@ -2,6 +2,7 @@
     -fx-font-family: 'Verdana';
     -fx-font-size: 18px;
     -fx-base: lightsteelblue;
+
 }
 
 .label{
@@ -15,4 +16,15 @@
 .moj-label{
     -fx-background-color: midnightblue;
     -fx-text-fill:lightsteelblue;
+}
+
+/*.moj-label:hover{*/
+/*    -fx-background-color:lightsteelblue;*/
+/*    -fx-text-fill:midnightblue;*/
+
+/*}*/
+
+
+.text-area{
+    -fx-background-color: midnightblue;
 }
