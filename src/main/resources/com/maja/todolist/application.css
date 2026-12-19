@@ -1,8 +1,13 @@
 .root {
     -fx-font-family: 'Verdana';
     -fx-font-size: 18px;
+    -fx-text-fill: midnightblue;
     -fx-base: lightsteelblue;
+    -fx-pref-column-count:30;
 
+}
+.label, .text-field, .text-area {
+    -fx-text-fill: midnightblue;
 }
 
 /*.label{*/
@@ -39,4 +44,5 @@
     -fx-background-color: midnightblue;
     -fx-border-width: 10px;
     -fx-border-color: lightsteelblue;
+    -fx-pref-column-count:30;
 }
