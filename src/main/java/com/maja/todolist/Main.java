@@ -15,6 +15,8 @@ public class Main extends Application {
         Scene scene = new Scene(fxmlLoader.load(), 900, 500);
         scene.getStylesheets().add(Main.class.getResource("application.css").toExternalForm());
         stage.setTitle("Todo List");
+        stage.setMinWidth(600);
+        stage.setMinHeight(400);
         stage.setScene(scene);
         stage.show();
     }
