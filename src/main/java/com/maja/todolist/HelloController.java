@@ -276,7 +276,7 @@ public class HelloController {
     private void updateDetails(TodoItem item){
 
         itemDetailArea.setText(item.getDetails());
-        DateTimeFormatter df = DateTimeFormatter.ofPattern("d MMMM, yyyy");
+        DateTimeFormatter df = DateTimeFormatter.ofPattern("dd.MM.yyyy");
         deadlineLabel.setText(df.format(item.getDeadline()));
     }
 
