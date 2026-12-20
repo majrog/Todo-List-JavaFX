@@ -7,8 +7,6 @@ import javafx.beans.value.ChangeListener;
 import javafx.beans.value.ObservableValue;
 import javafx.collections.transformation.FilteredList;
 import javafx.collections.transformation.SortedList;
-import javafx.event.ActionEvent;
-import javafx.event.EventHandler;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.control.*;
@@ -55,15 +53,13 @@ public class HelloController {
 
         listContextMenu= new ContextMenu();
         MenuItem deleteMenuItem = new MenuItem("Delete");
-        deleteMenuItem.setOnAction(new EventHandler<ActionEvent>() {
-            @Override
-            public void handle(ActionEvent event) {
-                TodoItem item = todoListView.getSelectionModel().getSelectedItem();
-                deleteItem(item);
-            }
-        });
+        MenuItem editMenuItem = new MenuItem("Edit");
 
-        listContextMenu.getItems().addAll(deleteMenuItem);
+        editMenuItem.setOnAction(event -> showEditItemDialog());
+        deleteMenuItem.setOnAction(event -> deleteItem(todoListView.getSelectionModel().getSelectedItem()));
+
+        listContextMenu.getItems().addAll(deleteMenuItem,editMenuItem);
+
         todoListView.getSelectionModel().selectedItemProperty().addListener(new ChangeListener<TodoItem>() {
             @Override
             public void changed(ObservableValue<? extends TodoItem> observable, TodoItem oldValue, TodoItem newValue) {
@@ -182,6 +178,7 @@ public class HelloController {
         deadlineLabel.setText(item.getDeadline().toString());
 
     }
+
 
     @FXML
     public void deleteItem(TodoItem item) {
