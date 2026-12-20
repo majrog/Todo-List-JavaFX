@@ -13,7 +13,6 @@ import javafx.scene.control.*;
 import javafx.scene.input.KeyCode;
 import javafx.scene.input.KeyEvent;
 import javafx.scene.layout.BorderPane;
-import javafx.scene.paint.Color;
 import javafx.util.Callback;
 
 import java.io.IOException;
@@ -103,15 +102,19 @@ public class HelloController {
                     @Override
                     protected void updateItem(TodoItem item, boolean empty) {
                         super.updateItem(item, empty);
-                        if(empty){
+                        if(empty||item==null){
                             setText(null);
+                            setStyle("");
 
                         } else {
                             setText(item.getShortDescription());
                             if(item.getDeadline().isBefore(LocalDate.now().plusDays(1))){
-                                setTextFill(Color.RED);
+                                setStyle("-fx-text-fill: red;");
                             } else if(item.getDeadline().equals(LocalDate.now().plusDays(1))) {
-                                setTextFill(Color.ORANGE);
+                                setStyle("-fx-text-fill: orange;");
+                            }
+                            else {
+                                setStyle("");
                             }
                         }
                     }
