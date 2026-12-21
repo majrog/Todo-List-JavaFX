@@ -9,7 +9,7 @@
 <DialogPane xmlns:fx="http://javafx.com/fxml"
             fx:controller="com.maja.todolist.DialogController">
     <headerText>
-        Enter information
+        Enter information:
     </headerText>
     <content>
         <GridPane vgap="10" hgap="10">

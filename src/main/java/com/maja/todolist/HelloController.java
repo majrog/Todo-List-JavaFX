@@ -137,8 +137,8 @@ public class HelloController {
 
         Dialog<ButtonType>dialog= new Dialog<>();
         dialog.initOwner(mainBorderPane.getScene().getWindow());
-        dialog.setTitle("Add new Todo Item");
-        dialog.setHeaderText("Use this dialog to create a new todo item");
+        dialog.setTitle("Add new todo item.");
+        dialog.setHeaderText("Use this dialog to create a new todo item.");
         FXMLLoader fxmlLoader = new FXMLLoader();
         fxmlLoader.setLocation(getClass().getResource("todoItemDialog.fxml"));
         try{
@@ -234,8 +234,8 @@ public class HelloController {
         Dialog<ButtonType>dialog= new Dialog<>();
         dialog.initOwner(mainBorderPane.getScene().getWindow());
 
-        dialog.setTitle("Edit an existing Todo Item");
-        dialog.setHeaderText("Use this dialog to edit an existing TodoItem");
+        dialog.setTitle("Edit an existing todo item.");
+        dialog.setHeaderText("Use this dialog to edit an existing todo item.");
         FXMLLoader fxmlLoader = new FXMLLoader();
         fxmlLoader.setLocation(getClass().getResource("todoItemDialog.fxml"));
         try{

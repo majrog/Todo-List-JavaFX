@@ -11,17 +11,7 @@
 
     <top>
         <VBox>
-<!--            <MenuBar>-->
-<!--                <Menu text="File">-->
-<!--                    <items>-->
-<!--                        <MenuItem text = "New..." onAction="#showNewItemDialog"/>-->
-<!--                        <SeparatorMenuItem/>-->
-<!--                        <MenuItem text = "Edit..." onAction="#showEditItemDialog"/>-->
-<!--                        <SeparatorMenuItem/>-->
-<!--                        <MenuItem text="Exit" onAction="#handleExit"/>-->
-<!--                    </items>-->
-<!--                </Menu>-->
-<!--            </MenuBar>-->
+
             <ToolBar>
                 <HBox spacing="15">
                     <Button onAction="#showNewItemDialog">
